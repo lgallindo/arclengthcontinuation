@@ -185,11 +185,25 @@ keys
 REPO_ASSET_INDEX.md
 
 # COMMIT-AUTH / local sausage (propagated 2026-12-03)
-# Keep PROJECT_RULES.md tracked in this FOSS repo (agent bus + GP/SITE rules).
+# PROJECT_RULES.md is sausage-making (agent governance), not a public product doc.
 LATEST_COMMIT
+PROJECT_RULES.md
 SESSION_HANDOFF.md
 .cursor/
 handoff/
 cursor/
 *.coverage
 .quality/
+
+# FOSS: commit/handoff procedure scripts are sausage (use .local/scripts/)
+scripts/commit_from_latest.sh
+scripts/validate_latest_commit.py
+scripts/warn_tracked_sausage.py
+scripts/log_handoff.sh
+scripts/write_handoff_entry.py
+scripts/handoff_shards.py
+scripts/handoff_repo_root.py
+scripts/compact_handoff_monolith.py
+
+# NAME-003 sausage scans
+.codex-internal/

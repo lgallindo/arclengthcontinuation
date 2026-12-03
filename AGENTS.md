@@ -19,6 +19,15 @@ Agent entrypoint for **ArclengthContinuation** (`~/code/foss/arclength-continuat
 
 **COMM-OPEN:** When listing open/pending items, each open row must explain what / why open / done-looks-like (see `.cursor/rules/open-items-explained.mdc`).
 
+## Commit procedure (FOSS sausage)
+
+Governance commit tooling lives under **`.local/scripts/`** (not published):
+
+- `.local/scripts/commit_from_latest.sh --i-authorize-commit`
+- `.local/scripts/warn_tracked_sausage.py` + `sausage_paths.yaml` (blocks known sausage from staying tracked)
+
+Autonomia pattern: same path names in `.gitignore` / `info/exclude` (`PROJECT_RULES.md`, `SESSION_HANDOFF.md`, `handoff/`, `LATEST_COMMIT`, `.local/`). Under `foss/`, the procedure scripts themselves are also sausage.
+
 ## Standing constraints
 
 - No `--force`, no squash/ff merge without explicit authorization; conflicts → `git mergetool` unless user gives an explicit resolution (e.g. keep-both).
