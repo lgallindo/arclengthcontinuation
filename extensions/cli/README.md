@@ -9,13 +9,13 @@ The Arclength-Continuation CLI (`arclen`) is a customizable command line coding 
 **macOS / Linux:**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Arclength/continue/main/extensions/cli/scripts/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/lgallindo/arclengthcontinuation/main/extensions/cli/scripts/install.sh | bash
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
-irm https://raw.githubusercontent.com/Arclength/continue/main/extensions/cli/scripts/install.ps1 | iex
+irm https://raw.githubusercontent.com/lgallindo/arclengthcontinuation/main/extensions/cli/scripts/install.ps1 | iex
 ```
 
 Or install with npm if you have Node.js 20+:

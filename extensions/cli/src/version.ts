@@ -38,15 +38,23 @@ export async function getLatestVersion(
   latestVersionCache = (async () => {
     try {
       const id = getEventUserId();
-      const response = await fetch(
-        `https://api.arclength-continuation.dev/cn/info?id=${encodeURIComponent(id)}`,
-        { signal },
-      );
-      if (!response.ok) {
-        throw new Error(`HTTP error! status: ${response.status}`);
+      // Canonical path is /arclen/info (ADR_20261203T153500Z_API_INFO_PATH_AND_CN_SHIM).
+      // Fall back to legacy /cn/info until the API host serves the new route.
+      const paths = ["/arclen/info", "/cn/info"] as const;
+      let lastError: Error | null = null;
+      for (const path of paths) {
+        const response = await fetch(
+          `https://api.arclength-continuation.dev${path}?id=${encodeURIComponent(id)}`,
+          { signal },
+        );
+        if (!response.ok) {
+          lastError = new Error(`HTTP error! status: ${response.status}`);
+          continue;
+        }
+        const data = await response.json();
+        return data.version;
       }
-      const data = await response.json();
-      return data.version;
+      throw lastError ?? new Error("version info endpoints unavailable");
     } catch (error) {
       if (error instanceof Error && error.name === "AbortError") {
         // Request was aborted, don't log

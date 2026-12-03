@@ -1,18 +1,19 @@
 <Tabs>
   <Tab title="macOS / Linux">
     ```bash
-    curl -fsSL https://raw.githubusercontent.com/continuedev/continue/main/extensions/cli/scripts/install.sh | bash
+    curl -fsSL https://raw.githubusercontent.com/lgallindo/arclengthcontinuation/main/extensions/cli/scripts/install.sh | bash
     ```
   </Tab>
   <Tab title="Windows">
     ```powershell
-    irm https://raw.githubusercontent.com/continuedev/continue/main/extensions/cli/scripts/install.ps1 | iex
+    irm https://raw.githubusercontent.com/lgallindo/arclengthcontinuation/main/extensions/cli/scripts/install.ps1 | iex
     ```
   </Tab>
   <Tab title="npm (cross-platform)">
-    If you already have Node.js 20+:
+    If you already have Node.js 20+ and a published package for this fork:
     ```bash
-    npm i -g @continuedev/cli
+    npm i -g @arclength-continuation/cli
     ```
+    Until that scope is published, prefer the curl/irm installers above or build from this repository's `extensions/cli`.
   </Tab>
 </Tabs>

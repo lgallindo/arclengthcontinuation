@@ -183,3 +183,13 @@ keys
 # Internal sausage-making (plans, analyses, philology)
 .local/
 REPO_ASSET_INDEX.md
+
+# COMMIT-AUTH / local sausage (propagated 2026-12-03)
+# Keep PROJECT_RULES.md tracked in this FOSS repo (agent bus + GP/SITE rules).
+LATEST_COMMIT
+SESSION_HANDOFF.md
+.cursor/
+handoff/
+cursor/
+*.coverage
+.quality/

@@ -41,11 +41,11 @@
 [This GitHub project board](https://github.com/orgs/arclength-continuation/projects/2) is a list of ideas for how you can
 contribute to Arclength-Continuation. These aren't the only ways, but are a great starting point if you are new to the project. You
 can also browse the list
-of [good first issues](https://github.com/arclength-continuation/continue/issues?q=is:issue%20state:open%20label:good-first-issue).
+of [good first issues](https://github.com/lgallindo/arclengthcontinuation/issues?q=is:issue%20state:open%20label:good-first-issue).
 
 ## 🐛 Report Bugs
 
-If you find a bug, please [create an issue](https://github.com/arclength-continuation/continue/issues) to report it! A great bug
+If you find a bug, please [create an issue](https://github.com/lgallindo/arclengthcontinuation/issues) to report it! A great bug
 report includes:
 
 - A description of the bug
@@ -62,10 +62,10 @@ an enhancement are:
 - Create an issue
 
   - First, check whether a similar proposal has already been made
-  - If not, [create an issue](https://github.com/arclength-continuation/continue/issues)
+  - If not, [create an issue](https://github.com/lgallindo/arclengthcontinuation/issues)
   - Please describe the enhancement in as much detail as you can, and why it would be useful
 
-- Join the [GitHub Discussions](https://github.com/arclength-continuation/continue/discussions) and tell us about your idea
+- Join the [GitHub Discussions](https://github.com/lgallindo/arclengthcontinuation/discussions) and tell us about your idea
 
 ## 📖 Updating / Improving Documentation
 
@@ -131,7 +131,7 @@ npm i -g vite
 
 #### Fork the Arclength-Continuation Repository
 
-1. Go to the [Arclength-Continuation GitHub repository](https://github.com/arclength-continuation/continue) and fork it to your GitHub account.
+1. Go to the [Arclength-Continuation GitHub repository](https://github.com/lgallindo/arclengthcontinuation) and fork it to your GitHub account.
 
 2. Clone your forked repository to your local machine. Use: `git clone https://github.com/YOUR_USERNAME/continue.git`
 
@@ -192,7 +192,7 @@ To keep the Arclength-Continuation codebase clean and maintainable, we expect th
 - Keep changes focused. Multiple unrelated fixes should be opened as separate PRs
 - Write or update tests for new functionality
 - Update relevant documentation in the `docs` folder
-- **For new features**: Include a short screen recording or screenshot demonstrating the new functionality. This makes it much easier for us as contributors to review and understand your changes. See [this PR](https://github.com/arclength-continuation/continue/pull/6455) as a good example
+- **For new features**: Include a short screen recording or screenshot demonstrating the new functionality. This makes it much easier for us as contributors to review and understand your changes. See [this PR](https://github.com/lgallindo/arclengthcontinuation/pull/6455) as a good example
 - Open a PR against the `main` branch. Make sure to fill in the PR template
 
 ### Formatting
@@ -233,7 +233,7 @@ When contributing, please update or create the appropriate tests to help verify 
 
 ### Getting Help
 
-Join the [GitHub Discussions](https://github.com/arclength-continuation/continue/discussions) to engage with maintainers and other contributors.
+Join the [GitHub Discussions](https://github.com/lgallindo/arclengthcontinuation/discussions) to engage with maintainers and other contributors.
 
 ## Contributing New LLM Providers/Models
 
@@ -241,7 +241,7 @@ Join the [GitHub Discussions](https://github.com/arclength-continuation/continue
 
 Arclength-Continuation has support for more than a dozen different LLM "providers", making it easy to use models running on OpenAI,
 Ollama, Together, LM Studio, Msty, and more. You can find all of the existing
-providers [here](https://github.com/arclength-continuation/continue/tree/main/core/llm/llms), and if you see one missing, you can
+providers [here](https://github.com/lgallindo/arclengthcontinuation/tree/main/core/llm/llms), and if you see one missing, you can
 add it with the following steps:
 
 1. Create a new file in the `core/llm/llms` directory. The name of the file should be the name of the provider, and it
