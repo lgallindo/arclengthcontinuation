@@ -1,0 +1,33 @@
+# Lista interna de types e scopes — Conventional Commits (pt_BR, longform).
+language: pt_BR
+subject_max_chars: 72
+require_body: true
+latest_commit_file: LATEST_COMMIT
+
+types:
+  feat: Nova capacidade ou comportamento observável
+  fix: Correção de defeito em comportamento já existente
+  docs: Documentação humana
+  test: Testes automatizados
+  refactor: Reorganização sem mudança intencional de comportamento
+  chore: Manutenção (ignore, limpeza, tooling)
+  ci: Pipeline de integração
+  build: Empacotamento e artefatos de build
+  perf: Melhoria mensurável de desempenho
+  style: Formatação sem mudança de lógica
+  revert: Reversão explícita de commit anterior
+
+scopes:
+  api: Endpoints e contratos HTTP
+  config: Configuração
+  deps: Dependências
+  docs: Documentação geral
+  repo: Estrutura raiz, ignore, PROJECT_RULES
+  release: Versão e notas de release
+  test: Testes
+  quality: Guardas de qualidade
+  scripts: Scripts locais versionados
+  ui: Interface
+  core: Núcleo da aplicação
+  cli: Extensão CLI (arclen) e contratos associados
+  handoff: Stub SESSION_HANDOFF, shards e kit de logging

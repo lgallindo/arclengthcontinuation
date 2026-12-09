@@ -1,0 +1,27 @@
+{
+  "items": [
+    {
+      "id": "A",
+      "description": "gather facts",
+      "class": "Information_Provenance"
+    },
+    {
+      "id": "B",
+      "description": "plan work",
+      "class": "Planning_Step",
+      "dependsOn": ["A"]
+    },
+    {
+      "id": "C",
+      "description": "do thing",
+      "class": "Call_to_Action",
+      "dependsOn": ["A"]
+    },
+    {
+      "id": "D",
+      "description": "finish",
+      "class": "Call_to_Action",
+      "dependsOn": ["B", "C"]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "counts": {
+    "lfs_pointers": 0,
+    "missing_spdx_text": 2341,
+    "with_spdx": 20
+  },
+  "schema": "arclength.spdx_gate.baseline.v1"
+}
